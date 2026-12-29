@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">The Music Catalogue</title><desc id="desc">Moses Sakala, The Sakala Brothers and Angela Nyirenda — a Zambian music archive.</desc>
+<rect width="1200" height="630" fill="#10271f"/><rect width="1200" height="10" fill="#c6a16a"/>
+<g fill="none" stroke="#2a4a39" stroke-width="3"><circle cx="930" cy="315" r="250"/><circle cx="930" cy="315" r="210"/><circle cx="930" cy="315" r="170"/><circle cx="930" cy="315" r="130"/></g>
+<circle cx="930" cy="315" r="92" fill="#e2c596" stroke="#a9814b" stroke-width="9"/><circle cx="930" cy="315" r="10" fill="#10271f"/>
+<text x="88" y="120" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#e2c596">A ZAMBIAN MUSIC ARCHIVE</text>
+<path d="M88 142h57" stroke="#b86f4d" stroke-width="3"/>
+<g font-family="Georgia,'Times New Roman',serif"><text x="88" y="235" font-size="62" fill="#fffefa">Moses Sakala</text><text x="88" y="306" font-size="47" fill="#e2c596">The Sakala Brothers</text><text x="88" y="377" font-size="54" fill="#fffefa">&amp; Angela Nyirenda</text></g>
+<text x="90" y="435" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#b7c7bb">SONGS · ALBUMS · MUSICAL CREDITS</text>
+<path d="M88 496h1022" stroke="#4d6755" stroke-width="2"/>
+<text x="88" y="554" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#e2c596">THE MUSIC CATALOGUE</text><text x="88" y="582" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#aab9af">Last updated 29 December 2026</text></svg>
