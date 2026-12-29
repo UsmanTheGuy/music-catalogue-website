@@ -137,6 +137,49 @@
     });
   });
 
+
+  // Light/dark theme. The system preference applies until the visitor chooses manually.
+  const themeToggle = $('theme-toggle');
+  const themeIcon = themeToggle.querySelector('.theme-toggle-icon');
+  const themeText = themeToggle.querySelector('.theme-toggle-text');
+  const themeMeta = $('theme-color-meta');
+  const themeStorageKey = 'musicCatalogueTheme';
+  const themeMedia = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  let savedTheme = null;
+  try { savedTheme = localStorage.getItem(themeStorageKey); } catch (_) { /* Storage may be unavailable. */ }
+
+  function applyTheme(theme, persist = false) {
+    const validTheme = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = validTheme;
+    document.documentElement.style.colorScheme = validTheme;
+    const isDark = validTheme === 'dark';
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+    themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
+    themeToggle.setAttribute('title', `Switch to ${isDark ? 'light' : 'dark'} mode`);
+    themeIcon.textContent = isDark ? '☀' : '☾';
+    themeText.textContent = isDark ? 'Light mode' : 'Dark mode';
+    if (themeMeta) themeMeta.setAttribute('content', isDark ? '#111a15' : '#10271f');
+    if (persist) {
+      try { localStorage.setItem(themeStorageKey, validTheme); } catch (_) { /* Still works for this visit. */ }
+      savedTheme = validTheme;
+    }
+  }
+
+  const initialTheme = savedTheme === 'light' || savedTheme === 'dark'
+    ? savedTheme
+    : (themeMedia && themeMedia.matches ? 'dark' : 'light');
+  applyTheme(initialTheme);
+  themeToggle.addEventListener('click', () => {
+    applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true);
+  });
+  if (themeMedia) {
+    const handleSystemThemeChange = (event) => {
+      if (!savedTheme) applyTheme(event.matches ? 'dark' : 'light');
+    };
+    if (typeof themeMedia.addEventListener === 'function') themeMedia.addEventListener('change', handleSystemThemeChange);
+    else if (typeof themeMedia.addListener === 'function') themeMedia.addListener(handleSystemThemeChange);
+  }
+
   const menuToggle = $('menu-toggle');
   const mainNav = $('main-nav');
   menuToggle.addEventListener('click', () => {
