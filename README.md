@@ -12,6 +12,7 @@ A responsive, single-page static website presenting the consolidated song catalo
 - First-visit theme follows the visitor's operating-system preference.
 - The selected theme is saved in browser local storage and restored on later visits.
 - Search across song titles, collections and available credits.
+- Displays additional-lyrics credits where supplied in the catalogue.
 - Filter the catalogue by collection or artist/group.
 - Artist shortcuts for Moses Sakala, The Sakala Brothers and Angela Nyirenda.
 - Expandable album and project tracklists, with expand-all and collapse-all controls.
@@ -47,6 +48,10 @@ Keep the HTML, CSS, JavaScript, catalogue data and favicon together so their rel
 | `app.js` | Catalogue rendering, search, filters, artist shortcuts, theme behaviour, accordions and mobile navigation. |
 | `catalogue-data.js` | Album, track and available songwriting/arrangement/performance/production credits. |
 | `favicon.svg` | Custom browser icon. |
+| `og-image.svg` | Social-sharing preview artwork. |
+| `404.html` | Branded not-found page for GitHub Pages. |
+| `scripts/validate-catalogue.mjs` | Checks catalogue structure and website integrity. |
+| `.github/workflows/validate.yml` | Runs automated quality checks. |
 | `robots.txt` | Allows public search crawlers and points them to the sitemap. |
 | `sitemap.xml` | Declares the public catalogue homepage for search engines. |
 
@@ -66,6 +71,7 @@ The site supports both light and dark themes. On a visitor's first visit, it use
 - The *Londole* album is dated 1998. Other release years are shown only where they were supplied.
 - Original collection order and supplied track numbering are retained, including numbering gaps.
 - Blank credits display as **Not listed**. The site does not infer missing credits from production or unrelated fields.
+- Additional lyrics are shown as a separate contributor credit where supplied.
 - Credits are displayed from the supplied catalogue. The site is a catalogue presentation, not a rights-clearance determination.
 
 ## Browser support
@@ -75,3 +81,13 @@ The website uses standard HTML, CSS, JavaScript, CSS custom properties, `matchMe
 ## Licence and catalogue rights
 
 The repository contains the website implementation and catalogue data supplied for this project. Do not assume that inclusion in the catalogue grants permission to reproduce, distribute, adapt or commercially exploit any song, arrangement, performance or sound recording. Confirm the relevant rights with the applicable contributors and rights holders before reuse.
+
+
+## Automated checks
+
+GitHub Actions runs integrity checks for JavaScript syntax, catalogue JSON, unique collection IDs, expected track totals, the pre-rendered HTML catalogue, credit display, SEO metadata and required local assets. To run the checks locally:
+
+```sh
+node --check app.js
+node scripts/validate-catalogue.mjs
+```
