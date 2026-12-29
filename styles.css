@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --forest: #10271f;
   --forest-2: #18372b;
   --forest-3: #244638;
@@ -127,12 +128,12 @@ button { cursor: pointer; }
 .updated-block time { grid-column: 2; color: white; font: 500 16px var(--serif); }
 .updated-dot { width: 7px; height: 7px; border-radius: 50%; background: #9fc19d; box-shadow: 0 0 0 4px rgba(159,193,157,.12); }
 .filter-panel { padding: 13px; display: grid; grid-template-columns: minmax(230px,1.7fr) minmax(150px,1fr) minmax(160px,1.05fr) auto; gap: 10px; background: var(--surface-panel); border: 1px solid var(--line); }
-.search-field { min-width: 0; height: 51px; padding: 0 13px; display: flex; align-items: center; gap: 11px; background: var(--white); border: 1px solid var(--line); }
+.search-field { min-width: 0; height: 51px; padding: 0 13px; display: flex; align-items: center; gap: 11px; background: var(--surface-card); border: 1px solid var(--line); }
 .search-field svg { width: 17px; height: 17px; flex: 0 0 auto; fill: none; stroke: #758176; stroke-width: 1.7; }
 .search-field input { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--ink); background: transparent; font-size: 11px; }
 .search-field input::placeholder { color: var(--placeholder); }
 .search-field kbd { padding: 3px 6px; border: 1px solid var(--line); color: #8e9489; background: var(--surface-muted); font: 10px var(--sans); }
-.select-field { height: 51px; padding: 7px 11px 5px; display: flex; flex-direction: column; justify-content: center; gap: 3px; background: var(--white); border: 1px solid var(--line); }
+.select-field { height: 51px; padding: 7px 11px 5px; display: flex; flex-direction: column; justify-content: center; gap: 3px; background: var(--surface-card); border: 1px solid var(--line); }
 .select-field span { color: var(--text-muted); font-size: 7px; font-weight: 700; letter-spacing: 1.2px; }
 .select-field select { width: 100%; min-width: 0; padding: 0 18px 0 0; border: 0; outline: 0; color: var(--forest); background: transparent; font-size: 10px; font-weight: 600; cursor: pointer; }
 .reset-button { min-height: 51px; padding: 0 14px; border: 1px solid var(--control-border); color: var(--ink); background: transparent; font-size: 9px; font-weight: 700; white-space: nowrap; transition: background .2s; }
@@ -145,7 +146,7 @@ button { cursor: pointer; }
 .results-actions button:hover { color: var(--rust); }
 .results-actions span { width: 1px; height: 12px; background: var(--line); }
 .catalogue-list { padding-top: 14px; }
-.album-card { margin-bottom: 10px; background: var(--white); border: 1px solid var(--line); transition: border-color .2s, box-shadow .2s; }
+.album-card { margin-bottom: 10px; background: var(--surface-card); border: 1px solid var(--line); transition: border-color .2s, box-shadow .2s; }
 .album-card[open] { border-color: var(--open-border); box-shadow: var(--shadow-card); }
 .album-header { position: relative; min-height: 91px; padding: 15px 21px; display: grid; grid-template-columns: 48px minmax(0,1fr) auto; align-items: center; gap: 17px; list-style: none; cursor: pointer; }
 .album-header::-webkit-details-marker { display: none; }
@@ -383,4 +384,18 @@ button { cursor: pointer; }
   .album-card { break-inside: avoid; }
   .album-card:not([open]) .track-list, .album-card:not([open]) .debut-note { display: block; }
   .site-footer { padding: 10px 0; color: var(--ink); background: white; }
+}
+
+/* Keep interactive controls out of the way when JavaScript is unavailable. */
+.js-only { display: none; }
+.js-enabled .filter-panel.js-only { display: grid; }
+.js-enabled .results-toolbar.js-only { display: flex; }
+.no-js-note {
+  margin: 0 0 16px;
+  padding: 12px 15px;
+  color: var(--text-secondary);
+  background: var(--surface-panel);
+  border-left: 2px solid var(--gold);
+  font-size: 12px;
+  line-height: 1.7;
 }
