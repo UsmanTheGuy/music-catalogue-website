@@ -35,9 +35,9 @@ window.MUSIC_CATALOGUE = {
           "number": "2",
           "title": "Puteni Ichimwela",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -76,7 +76,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -89,7 +89,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Levy Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Levy Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -100,10 +100,10 @@ window.MUSIC_CATALOGUE = {
           "number": "7",
           "title": "Ba mayo",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -115,7 +115,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -126,10 +126,10 @@ window.MUSIC_CATALOGUE = {
           "number": "9",
           "title": "Kum’mawa",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "Moses Sakala",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -141,7 +141,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -190,7 +190,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -203,7 +203,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -216,7 +216,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -229,7 +229,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -240,10 +240,10 @@ window.MUSIC_CATALOGUE = {
           "number": "5",
           "title": "It’s alright Zambia",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "Moses Sakala",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -255,7 +255,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Levy Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Levy Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -302,10 +302,10 @@ window.MUSIC_CATALOGUE = {
           "number": "1",
           "title": "Ndina babaika",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "Moses Sakala",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -341,10 +341,10 @@ window.MUSIC_CATALOGUE = {
           "number": "4",
           "title": "Vina vina",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "Moses Sakala",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -354,10 +354,10 @@ window.MUSIC_CATALOGUE = {
           "number": "5",
           "title": "You even included me",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "Moses Sakala",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -380,9 +380,9 @@ window.MUSIC_CATALOGUE = {
           "number": "8",
           "title": "Ndina babaika long version",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -405,7 +405,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -418,7 +418,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -431,7 +431,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -444,7 +444,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -457,7 +457,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -470,7 +470,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -483,7 +483,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -496,7 +496,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -509,7 +509,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -522,7 +522,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -535,7 +535,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -548,7 +548,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -571,7 +571,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -584,7 +584,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -597,7 +597,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -610,7 +610,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -623,7 +623,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -636,7 +636,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -647,9 +647,9 @@ window.MUSIC_CATALOGUE = {
           "number": "7",
           "title": "Hallo hallo",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -662,7 +662,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -675,7 +675,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -688,7 +688,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -701,7 +701,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -712,9 +712,9 @@ window.MUSIC_CATALOGUE = {
           "number": "12",
           "title": "Zezele zezele",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -727,7 +727,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -750,8 +750,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -763,8 +763,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -776,8 +776,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -789,8 +789,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -802,8 +802,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -815,8 +815,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -828,8 +828,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -841,8 +841,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -854,8 +854,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -867,8 +867,8 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
-            "producer": "",
+            "vocalist": "Moses Sakala",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -890,7 +890,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -903,7 +903,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -916,7 +916,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -929,7 +929,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -942,7 +942,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -955,7 +955,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -968,7 +968,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -981,7 +981,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -994,7 +994,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1007,7 +1007,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1020,7 +1020,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1043,7 +1043,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1056,7 +1056,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1069,7 +1069,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1082,7 +1082,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1095,7 +1095,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1108,7 +1108,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1121,7 +1121,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1134,7 +1134,7 @@ window.MUSIC_CATALOGUE = {
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
-            "vocalist": "",
+            "vocalist": "Moses Sakala",
             "producer": "",
             "additionalLyrics": "",
             "sourceNote": ""
@@ -1282,10 +1282,10 @@ window.MUSIC_CATALOGUE = {
           "number": "2",
           "title": "It’s your rights",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1295,10 +1295,10 @@ window.MUSIC_CATALOGUE = {
           "number": "3",
           "title": "Kamzumi",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1308,10 +1308,10 @@ window.MUSIC_CATALOGUE = {
           "number": "4",
           "title": "Make trade fair",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1347,10 +1347,10 @@ window.MUSIC_CATALOGUE = {
           "number": "7",
           "title": "New dawn",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1360,10 +1360,10 @@ window.MUSIC_CATALOGUE = {
           "number": "8",
           "title": "New dawn (dance version)",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1373,10 +1373,10 @@ window.MUSIC_CATALOGUE = {
           "number": "9",
           "title": "Puteni ichimwela",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1399,10 +1399,10 @@ window.MUSIC_CATALOGUE = {
           "number": "11",
           "title": "Voter Registration",
           "credits": {
-            "composer": "Moses Sakala / Levy Sakala",
+            "composer": "The Sakala Brothers",
             "arrangement": "",
-            "vocalist": "Moses Sakala / Levy Sakala",
-            "producer": "Moses Sakala / Levy Sakala",
+            "vocalist": "The Sakala Brothers",
+            "producer": "The Sakala Brothers",
             "additionalLyrics": "",
             "sourceNote": ""
           },
