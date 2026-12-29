@@ -17,6 +17,9 @@ A responsive, single-page static website presenting the consolidated song catalo
 - Expandable album and project tracklists, with expand-all and collapse-all controls.
 - Keyboard shortcut `/` to focus the search field and `Escape` to clear search/close mobile navigation.
 - Accessible labels, visible keyboard focus, reduced-motion consideration and a skip-to-content link.
+- A complete HTML-rendered catalogue fallback remains available when JavaScript is disabled; interactive filters are shown only when JavaScript is active.
+- Canonical URL, Open Graph/Twitter metadata and basic CollectionPage structured data.
+- `robots.txt` and `sitemap.xml` for search discovery.
 - No framework, package manager, database, backend or build step.
 
 ## Run locally
@@ -44,6 +47,12 @@ Keep the HTML, CSS, JavaScript, catalogue data and favicon together so their rel
 | `app.js` | Catalogue rendering, search, filters, artist shortcuts, theme behaviour, accordions and mobile navigation. |
 | `catalogue-data.js` | Album, track and available songwriting/arrangement/performance/production credits. |
 | `favicon.svg` | Custom browser icon. |
+| `robots.txt` | Allows public search crawlers and points them to the sitemap. |
+| `sitemap.xml` | Declares the public catalogue homepage for search engines. |
+
+## Search discovery and no-JavaScript support
+
+The album and track register is also present in the initial HTML, so the catalogue remains readable if JavaScript is disabled and important song titles and credits are available to crawlers before the interactive app replaces the initial markup. Search metadata includes a canonical URL, Open Graph and Twitter summary fields, and CollectionPage structured data. The root `robots.txt` points crawlers to `sitemap.xml`.
 
 ## Theme behaviour
 
