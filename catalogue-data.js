@@ -891,7 +891,7 @@ window.MUSIC_CATALOGUE = {
             "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -901,10 +901,10 @@ window.MUSIC_CATALOGUE = {
           "number": "2",
           "title": "Sindala",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -914,10 +914,10 @@ window.MUSIC_CATALOGUE = {
           "number": "3",
           "title": "Mulilo uchingilila abakulu",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -927,10 +927,10 @@ window.MUSIC_CATALOGUE = {
           "number": "4",
           "title": "Chimuti cha msolo",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -940,10 +940,10 @@ window.MUSIC_CATALOGUE = {
           "number": "5",
           "title": "Lukupa siba kwa ma nduna",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -953,10 +953,10 @@ window.MUSIC_CATALOGUE = {
           "number": "6",
           "title": "Kwangala kwa chilo ulupwa",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -966,10 +966,10 @@ window.MUSIC_CATALOGUE = {
           "number": "7",
           "title": "Chobaba",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -979,10 +979,10 @@ window.MUSIC_CATALOGUE = {
           "number": "8",
           "title": "Mfumu ya mutima",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -992,10 +992,10 @@ window.MUSIC_CATALOGUE = {
           "number": "9",
           "title": "Chikondi cha mulungu",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1005,10 +1005,10 @@ window.MUSIC_CATALOGUE = {
           "number": "10",
           "title": "Uzakaonako",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1018,10 +1018,10 @@ window.MUSIC_CATALOGUE = {
           "number": "11",
           "title": "One Zambia One Nation",
           "credits": {
-            "composer": "",
+            "composer": "Moses Sakala",
             "arrangement": "",
             "vocalist": "Moses Sakala",
-            "producer": "",
+            "producer": "Moses Sakala",
             "additionalLyrics": "",
             "sourceNote": ""
           },
@@ -1466,7 +1466,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1492,7 +1492,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "",
             "producer": "",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1518,7 +1518,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         }
@@ -1541,7 +1541,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1593,7 +1593,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1606,7 +1606,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song Chorus"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1619,7 +1619,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song Chorus"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1645,7 +1645,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1671,7 +1671,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song Chorus Only"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         }
@@ -1694,7 +1694,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Public Domain Traditional Song Chorus"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1834,7 +1834,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Chorus Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1847,7 +1847,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1938,7 +1938,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1951,7 +1951,7 @@ window.MUSIC_CATALOGUE = {
             "vocalist": "Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": "Traditional Song"
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
