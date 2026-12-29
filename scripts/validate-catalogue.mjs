@@ -28,10 +28,10 @@ const htmlCredit = (value) => value ? String(value).replace(/[&<>"']/g, (char) =
 for (const album of albums) {
   const block = html.match(new RegExp(`<details class="album-card"[^>]*data-album-id="${album.id}"[\\s\\S]*?<\\/details>`))?.[0];
   if (!block) { fail(`Static HTML fallback is missing ${album.title}`); continue; }
-  const rows = [...block.matchAll(/<article class="track-row">[\\s\\S]*?<\\/article>/g)].map((match) => match[0]);
+  const rows = [...block.matchAll(/<article class="track-row">[\s\S]*?<\/article>/g)].map((match) => match[0]);
   if (rows.length !== album.tracks.length) { fail(`Static HTML track count does not match for ${album.title}`); continue; }
   album.tracks.forEach((track, index) => {
-    const cell = rows[index].match(/<div class="track-credit"><span class="track-credit-label">Vocalist<\\/span><span>([\\s\\S]*?)<\\/span><\\/div>/);
+    const cell = rows[index].match(/<div class="track-credit"><span class="track-credit-label">Vocalist<\/span><span>([\s\S]*?)<\/span><\/div>/);
     if (!cell || cell[1] !== htmlCredit(track.credits?.vocalist || '')) fail(`Static vocalist credit does not match data for ${album.title}, track ${track.number}`);
   });
 }
