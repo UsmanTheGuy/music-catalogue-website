@@ -181,7 +181,7 @@ window.MUSIC_CATALOGUE = {
       "title": "Sandra",
       "display": "Moses Sakala — Sandra Album",
       "category": "Moses Sakala",
-      "releaseYear": "",
+      "releaseYear": "2001",
       "description": "",
       "tracks": [
         {
@@ -295,7 +295,7 @@ window.MUSIC_CATALOGUE = {
       "title": "Madzi Amoyo",
       "display": "Moses Sakala — Madzi Amoyo Album",
       "category": "Moses Sakala",
-      "releaseYear": "",
+      "releaseYear": "2002",
       "description": "",
       "tracks": [
         {
@@ -562,7 +562,7 @@ window.MUSIC_CATALOGUE = {
       "title": "Born in Matero",
       "display": "Moses Sakala — Born in Matero",
       "category": "Moses Sakala",
-      "releaseYear": "",
+      "releaseYear": "2013",
       "description": "",
       "tracks": [
         {
@@ -606,7 +606,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "4",
-          "title": "Ngoni bemba love skit",
+          "title": "Ngoni Bemba Love Skit (feat. Rita)",
           "credits": {
             "composer": "",
             "arrangement": "",
@@ -619,7 +619,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "5",
-          "title": "Ngoni bembe love",
+          "title": "Ngoni Bemba Love (feat. Tracy)",
           "credits": {
             "composer": "",
             "arrangement": "",
@@ -684,7 +684,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "10",
-          "title": "Mungoni ft Tracy",
+          "title": "Mungoni (feat. Tracy)",
           "credits": {
             "composer": "",
             "arrangement": "",
@@ -741,7 +741,7 @@ window.MUSIC_CATALOGUE = {
       "title": "Madaliso",
       "display": "Moses Sakala — Madaliso Album",
       "category": "Moses Sakala",
-      "releaseYear": "",
+      "releaseYear": "2011",
       "description": "",
       "tracks": [
         {
@@ -798,7 +798,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "5",
-          "title": "One Zambia",
+          "title": "One Zambia One Love",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -881,12 +881,12 @@ window.MUSIC_CATALOGUE = {
       "title": "Mr Moses Sakala",
       "display": "Moses Sakala — Mr Moses Sakala",
       "category": "Moses Sakala",
-      "releaseYear": "",
+      "releaseYear": "2020",
       "description": "",
       "tracks": [
         {
           "number": "1",
-          "title": "Kulila kwa nkalamu",
+          "title": "Kulila Kwa Nkhalamu",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -899,7 +899,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "2",
-          "title": "Sindala",
+          "title": "Sindale",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -912,7 +912,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "3",
-          "title": "Mulilo uchingilila abakulu",
+          "title": "Umulilo Ucingilila Abakulu",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -925,7 +925,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "4",
-          "title": "Chimuti cha msolo",
+          "title": "Chimuti cha M'soro",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -951,7 +951,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "6",
-          "title": "Kwangala kwa chilo ulupwa",
+          "title": "Ukwangala kwa cila ulupwa",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -977,7 +977,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "8",
-          "title": "Mfumu ya mutima",
+          "title": "Mfumu Ya M'tima Wanga",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1003,7 +1003,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "10",
-          "title": "Uzakaonako",
+          "title": "Uzaonako",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1091,7 +1091,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "5",
-          "title": "Dance Ya Zambia",
+          "title": "Dance ya Zambia",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1104,7 +1104,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "6",
-          "title": "Tubalumbe Basola Milambo",
+          "title": "Tubalumbe Basolola Milambo",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1155,12 +1155,12 @@ window.MUSIC_CATALOGUE = {
           "number": "1",
           "title": "Ampezeni",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1168,12 +1168,12 @@ window.MUSIC_CATALOGUE = {
           "number": "2",
           "title": "Galileya",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda",
             "producer": "Moses Sakala / Ncwala Organization Committee",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1181,25 +1181,25 @@ window.MUSIC_CATALOGUE = {
           "number": "3",
           "title": "Lishombe",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
         {
           "number": "4",
-          "title": "Ngoni king",
+          "title": "Ngoni King",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda / Debbie",
             "producer": "Moses Sakala / Ncwala Organization Committee",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1207,12 +1207,12 @@ window.MUSIC_CATALOGUE = {
           "number": "5",
           "title": "Nguba",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda",
             "producer": "Moses Sakala / Ncwala Organization Committee",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
@@ -1220,38 +1220,38 @@ window.MUSIC_CATALOGUE = {
           "number": "6",
           "title": "Nvenve",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
         {
           "number": "7",
-          "title": "Siyakumbula",
+          "title": "Siyakhumbula",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala / Angela Nyirenda",
             "producer": "Moses Sakala / Ncwala Organization Committee",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         },
         {
           "number": "8",
-          "title": "Walutilila",
+          "title": "Walutilila Ungoni",
           "credits": {
-            "composer": "Original Traditional Song",
+            "composer": "",
             "arrangement": "Moses Sakala",
             "vocalist": "Moses Sakala",
             "producer": "Moses Sakala",
             "additionalLyrics": "",
-            "sourceNote": ""
+            "sourceNote": "Traditional song"
           },
           "year": ""
         }
@@ -1428,12 +1428,12 @@ window.MUSIC_CATALOGUE = {
       "title": "Malo Abwino",
       "display": "Malo Abwino Album — Angela Nyirenda",
       "category": "Angela Nyirenda",
-      "releaseYear": "",
+      "releaseYear": "2004",
       "description": "",
       "tracks": [
         {
           "number": "1",
-          "title": "Nupempako ma key",
+          "title": "Nupemphako ma key",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1485,7 +1485,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "5",
-          "title": "Ndayeya Kwenda",
+          "title": "Ndayeyakwenda (Chingande)",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1560,7 +1560,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "3",
-          "title": "Ti Jowe Jowe",
+          "title": "Tijobe Jobe",
           "credits": {
             "composer": "Moses Sakala / Angela Nyirenda",
             "arrangement": "",
@@ -1625,7 +1625,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "8",
-          "title": "Nfumu ya mutima wanga",
+          "title": "Mfumu Ya M'Tima Wanga",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1664,7 +1664,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "11",
-          "title": "Mtesi",
+          "title": "Mutesi",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1713,7 +1713,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "3",
-          "title": "Angati Mwezo ziwa",
+          "title": "Angati Mwenzo Ziba",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1726,7 +1726,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "4",
-          "title": "Chin’ngoma Chalilimuka",
+          "title": "Chin'ngoma Chalilimuka",
           "credits": {
             "composer": "Moses Sakala",
             "arrangement": "",
@@ -1804,7 +1804,7 @@ window.MUSIC_CATALOGUE = {
         },
         {
           "number": "10",
-          "title": "Mulugu Aliko",
+          "title": "Mulungu Aliko",
           "credits": {
             "composer": "Angela Nyirenda",
             "arrangement": "",
@@ -1822,7 +1822,7 @@ window.MUSIC_CATALOGUE = {
       "title": "Salary",
       "display": "Salary Album — Angela Nyirenda",
       "category": "Angela Nyirenda",
-      "releaseYear": "",
+      "releaseYear": "2015",
       "description": "",
       "tracks": [
         {
