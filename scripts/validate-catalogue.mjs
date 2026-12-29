@@ -23,6 +23,6 @@ if (!html.includes('property="og:image"') || !html.includes('name="twitter:image
 if (!html.includes('rel="canonical"') || !html.includes('application/ld+json')) fail('Canonical URL or structured data is missing');
 if (!app.includes("renderCredit('Additional lyrics', c.additionalLyrics)") || !html.includes('track-credit-label">Additional lyrics</span>')) fail('Additional-lyrics credit is not rendered in both app and static HTML');
 if (!css.includes('--surface-card: #1b2921;') || !css.includes(':root[data-theme="dark"]')) fail('Dark-theme card surfaces are not configured');
-for (const path of ['../index.html','../styles.css','../app.js','../catalogue-data.js','../favicon.svg','../og-image.svg','../404.html','../robots.txt','../sitemap.xml']) if (!existsSync(new URL(path, import.meta.url))) fail(`Required file is missing: ${path}`);
+for (const path of ['../index.html','../styles.css','../app.js','../catalogue-data.js','../favicon.svg','../og-image.svg','../og-image.png','../404.html','../robots.txt','../sitemap.xml']) if (!existsSync(new URL(path, import.meta.url))) fail(`Required file is missing: ${path}`);
 if (process.exitCode) process.exit(process.exitCode);
 console.log(`PASS: ${albums.length} collections, ${tracks.length} tracks, static fallback, credits, metadata and required assets.`);
