@@ -3,14 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#10271f">
+  <meta name="theme-color" content="#10271f" id="theme-color-meta">
   <meta name="description" content="Browse the consolidated music catalogue of Moses Sakala, The Sakala Brothers and Angela Nyirenda. Explore albums, songs and recorded credits.">
   <meta name="keywords" content="Moses Sakala, Sakala Brothers, Angela Nyirenda, Zambian music, song catalogue, albums">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Moses Sakala · The Sakala Brothers · Angela Nyirenda | Music Catalogue">
   <meta property="og:description" content="A consolidated catalogue of songs, albums and music credits.">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Moses Sakala · The Sakala Brothers · Angela Nyirenda — Music Catalogue</title>
+  <script>
+    (() => {
+      const key = 'musicCatalogueTheme';
+      let savedTheme = null;
+      try { savedTheme = localStorage.getItem(key); } catch (_) { /* Storage may be unavailable. */ }
+      const systemPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = savedTheme === 'light' || savedTheme === 'dark'
+        ? savedTheme
+        : (systemPrefersDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -35,6 +47,10 @@
         <a href="#artists">Artists</a>
         <a href="#catalogue">Song catalogue</a>
         <a href="#top" class="nav-top">Back to top <span aria-hidden="true">↑</span></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+          <span class="theme-toggle-text">Dark mode</span>
+        </button>
       </nav>
     </div>
   </header>
