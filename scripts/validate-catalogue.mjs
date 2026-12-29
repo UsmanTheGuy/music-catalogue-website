@@ -20,6 +20,10 @@ if (tracks.length !== 147) fail(`Expected 147 track entries, found ${tracks.leng
 const sakalaAlbums = albums.filter((album) => album.category === 'Moses Sakala');
 if (sakalaAlbums.some((album) => album.tracks.some((track) => !track.credits?.vocalist))) fail('Moses Sakala album tracks must have a vocalist unless a different vocalist is explicitly credited');
 if (tracks.some(({ track }) => Object.values(track.credits || {}).includes('Moses Sakala / Levy Sakala'))) fail('Joint Moses Sakala and Levy Sakala credits must display as The Sakala Brothers');
+const mrMoses = albums.find((album) => album.title === 'Mr Moses Sakala');
+if (!mrMoses || mrMoses.tracks.some((track) => ['composer','vocalist','producer'].some((role) => track.credits?.[role] !== 'Moses Sakala'))) fail('Mr Moses Sakala must credit Moses Sakala as composer, vocalist and producer on every track');
+if (tracks.some(({ track }) => /public\\s+domain/i.test(track.credits?.sourceNote || ''))) fail('Traditional song notes must not state public-domain status');
+if (tracks.some(({ track }) => /traditional/i.test(track.credits?.sourceNote || '') && track.credits.sourceNote !== 'Traditional song')) fail('Traditional song notes must use the standardized wording: Traditional song');
 const madaliso = albums.find((album) => album.title === 'Madaliso');
 if (!madaliso || madaliso.tracks.some((track) => ['composer','vocalist','producer'].some((role) => track.credits?.[role] !== 'Moses Sakala'))) fail('Madaliso must credit Moses Sakala as composer, vocalist and producer on every track');
 const londole = albums.find((album) => album.title === 'Londole');
@@ -33,6 +37,9 @@ for (const album of albums) {
   album.tracks.forEach((track, index) => {
     const cell = rows[index].match(/<div class="track-credit"><span class="track-credit-label">Vocalist<\/span><span>([\s\S]*?)<\/span><\/div>/);
     if (!cell || cell[1] !== htmlCredit(track.credits?.vocalist || '')) fail(`Static vocalist credit does not match data for ${album.title}, track ${track.number}`);
+    const note = rows[index].match(/<span class="track-source">([\s\S]*?)<\/span>/);
+    const expectedNote = track.credits?.sourceNote || '';
+    if ((note?.[1] || '') !== expectedNote) fail(`Static traditional-source note does not match data for ${album.title}, track ${track.number}`);
   });
 }
 
