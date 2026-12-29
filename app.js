@@ -62,6 +62,7 @@
       ${renderCredit('Composer', c.composer)}
       ${renderCredit('Rearranged by', arrangement)}
       ${renderCredit('Vocalist', c.vocalist)}
+      ${renderCredit('Additional lyrics', c.additionalLyrics)}
       ${renderCredit('Producer', c.producer)}
     </article>`;
   }
@@ -182,17 +183,19 @@
 
   const menuToggle = $('menu-toggle');
   const mainNav = $('main-nav');
+  function closeMobileNav() {
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Open navigation');
+    mainNav.classList.remove('is-open');
+  }
   menuToggle.addEventListener('click', () => {
     const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
     menuToggle.setAttribute('aria-expanded', String(!isOpen));
     menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
     mainNav.classList.toggle('is-open', !isOpen);
   });
-  mainNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Open navigation');
-    mainNav.classList.remove('is-open');
-  }));
+  mainNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMobileNav));
+  themeToggle.addEventListener('click', closeMobileNav);
 
   document.addEventListener('keydown', (event) => {
     const tag = document.activeElement && document.activeElement.tagName;
@@ -207,9 +210,7 @@
         applyFilters();
         searchInput.blur();
       }
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Open navigation');
-      mainNav.classList.remove('is-open');
+      closeMobileNav();
     }
   });
 
