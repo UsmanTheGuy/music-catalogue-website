@@ -17,6 +17,32 @@ if (albums.some((album) => !album.title || !Array.isArray(album.tracks))) fail('
 const tracks = albums.flatMap((album) => album.tracks.map((track) => ({ album, track })));
 if (tracks.length !== 147) fail(`Expected 147 track entries, found ${tracks.length}`);
 
+const expectedTitles = {
+  'Mr Moses Sakala': {'1':'Kulila Kwa Nkhalamu','2':'Sindale','3':'Umulilo Ucingilila Abakulu','4':"Chimuti cha M'soro",'6':'Ukwangala kwa cila ulupwa','8':"Mfumu Ya M'tima Wanga",'10':'Uzaonako'},
+  'Madaliso': {'5':'One Zambia One Love'},
+  'Born in Matero': {'4':'Ngoni Bemba Love Skit (feat. Rita)','5':'Ngoni Bemba Love (feat. Tracy)','10':'Mungoni (feat. Tracy)'},
+  'Amigo': {'6':'Tubalumbe Basolola Milambo'},
+  'Ngoni Songs': {'7':'Siyakhumbula','8':'Walutilila Ungoni'},
+  'Malo Abwino': {'1':'Nupemphako ma key','5':'Ndayeyakwenda (Chingande)'},
+  'Ngoma': {'3':'Tijobe Jobe','8':"Mfumu Ya M'Tima Wanga",'11':'Mutesi'},
+  'Zambian Girls': {'3':'Angati Mwenzo Ziba','4':"Chin'ngoma Chalilimuka",'10':'Mulungu Aliko'}
+};
+for (const [albumTitle, expected] of Object.entries(expectedTitles)) {
+  const album = albums.find((item) => item.title === albumTitle);
+  if (!album) { fail(`Missing corrected album: ${albumTitle}`); continue; }
+  for (const [number, title] of Object.entries(expected)) {
+    if (album.tracks.find((track) => String(track.number) === number)?.title !== title) fail(`Unexpected spelling for ${albumTitle}, track ${number}`);
+  }
+}
+const releaseYearChecks = {'Sandra':'2001','Madzi Amoyo':'2002','Born in Matero':'2013','Malo Abwino':'2004','Salary':'2015','Mr Moses Sakala':'2020','Madaliso':'2011'};
+for (const [albumTitle, year] of Object.entries(releaseYearChecks)) {
+  if (albums.find((album) => album.title === albumTitle)?.releaseYear !== year) fail(`Unexpected documented release year for ${albumTitle}`);
+}
+if (tracks.some(({ track }) => track.credits?.composer === 'Original Traditional Song')) fail('Traditional origin must not appear as a composer credit');
+const traditionalCount = tracks.filter(({ track }) => track.credits?.sourceNote === 'Traditional song').length;
+if (traditionalCount !== 22) fail(`Expected 22 traditional-source labels, found ${traditionalCount}`);
+
+
 const sakalaAlbums = albums.filter((album) => album.category === 'Moses Sakala');
 if (sakalaAlbums.some((album) => album.tracks.some((track) => !track.credits?.vocalist))) fail('Moses Sakala album tracks must have a vocalist unless a different vocalist is explicitly credited');
 if (tracks.some(({ track }) => Object.values(track.credits || {}).includes('Moses Sakala / Levy Sakala'))) fail('Joint Moses Sakala and Levy Sakala credits must display as The Sakala Brothers');
