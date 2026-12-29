@@ -48,7 +48,7 @@ Keep the HTML, CSS, JavaScript, catalogue data and favicon together so their rel
 | `app.js` | Catalogue rendering, search, filters, artist shortcuts, theme behaviour, accordions and mobile navigation. |
 | `catalogue-data.js` | Album, track and available songwriting/arrangement/performance/production credits. |
 | `favicon.svg` | Custom browser icon. |
-| `og-image.svg` | Social-sharing preview artwork. |
+| `og-image.png` | Social-sharing preview artwork. |
 | `404.html` | Branded not-found page for GitHub Pages. |
 | `scripts/validate-catalogue.mjs` | Checks catalogue structure and website integrity. |
 | `.github/workflows/validate.yml` | Runs automated quality checks. |
